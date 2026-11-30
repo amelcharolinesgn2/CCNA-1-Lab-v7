@@ -10,9 +10,9 @@ Lab 6	Viewing Network Device MAC Addresses			Chapter 5 Lab Viewing Network Devic
 Lab 7	Configure Initial Router Settings			Chapter 6 Lab Configure Initial Router Settings
 Lab 8	Configuring IPv6 Addressing				Chapter 7 Lab Configuring IPv6 Addressing
 Lab 9	Calculating IPv4 Subnets				Chapter 8 Lab Calculating IPv4 Subnets
-Lab 10 	Data-Communication-and-Networking			Chapter 9 Lab Data-Communication-and-Networking
-Lab 11
-Lab 12
+Lab 10 	Configure Basic Router Settings				Chapter 9 Lab Data-Communication-and-Networking
+Lab 11   A DHCP DNS	
+Lab 12  1_Setup and Configure a DHCP, DNS Configuration									Setup and Configure a DHCP Server https://seneca-ictoer.github.io/OSL740/A-Labs/lab8; https://lmapmt.github.io/portfolio/packettracerlab3-2.html; https://github.com/mosioc/packet-tracer-dhcp-dns
 Lab 13
 
 
